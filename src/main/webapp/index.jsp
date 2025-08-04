@@ -1,0 +1,25 @@
+<%@ page contentType="text/html; charset=UTF-8" pageEncoding="UTF-8" %>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JSP - Hello World</title>
+</head>
+<body>
+<h1><%= "Hello World!" %>
+</h1>
+<br/>
+<a href="hello-servlet">Hello Servlet</a>
+<br>
+<a href="home">Home page</a>
+<br>
+<a href="time">Đây là nơi hiển thị thời gian</a>
+<br>
+<a href="user">User Data</a>
+<br>
+<a href="customer"> Customers</a>
+<br>
+<a href="change">Change money</a>
+<br>
+<a href="login"> Login</a>
+</body>
+</html>
